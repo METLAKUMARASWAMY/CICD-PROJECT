@@ -31,7 +31,7 @@ jobs:
       - name: Configure Git identity
         run: |
           git config --global user.name "KumarSwamyMetla"
-          git config --global user.email "Kumarmetla@98"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
 
       - name: Authenticate and deploy to GitHub Pages
         env:

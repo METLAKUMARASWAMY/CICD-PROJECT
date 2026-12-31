@@ -14,3 +14,4 @@ backend/dist/
 frontend/.env
 backend/.env
 admin/.env
+k8s.env

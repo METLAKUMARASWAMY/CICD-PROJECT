@@ -1,2 +1,8 @@
 node_modules
 npm-debug.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+k8s.env
